@@ -1,0 +1,22 @@
+piece                                                  v6       v7       v8  midi_v2    pthmm
+batik/kv279_3/kv279_3                              0.0024   0.0021   0.0008   0.0015   0.0069
+batik/kv279_1/kv279_1                              0.0120   0.0122   0.0076   0.0013   0.0058
+batik/kv280_1/kv280_1                              0.0118   0.0090   0.0075   0.0012   0.0148
+asap/Piano_Sonatas_10-1/Hou02M                     0.0142   0.0103   0.0077   0.0011   0.0030
+asap/Prelude_bwv_862/Song04M                       0.0047   0.0030   0.0030   0.0012   0.0000
+batik/kv283_3/kv283_3                              0.0134   0.0111   0.0088   0.0026   0.0187
+batik/kv283_1/kv283_1                              0.0020   0.0015   0.0001   0.0005   0.0024
+asap/Prelude_bwv_891/Duepree06M                    0.0004   0.0004   0.0000   0.0000   0.0000
+batik/kv282_3/kv282_3                              0.0143   0.0107   0.0089   0.0012   0.0060
+asap/Fugue_bwv_858/VuV01M                          0.0101   0.0101   0.0098   0.0000   0.0043
+asap/Prelude_bwv_863/LeeN01M                       0.0030   0.0030   0.0030   0.0030   0.0061
+asap/Piano_Sonatas_5-1/Colafelice02M               0.0279   0.0119   0.0070   0.0000   0.0009
+asap/Fugue_bwv_863/Shychko01M                      0.0012   0.0050   0.0025   0.0000   0.0000
+asap/Transcendental_Etudes_10/CaoJ03M              0.0934   0.0815   0.0684   0.0409   0.0400
+asap/Prelude_bwv_873/Lisiecki13M                   0.0390   0.0323   0.0295   0.0189   0.1207
+vienna/Chopin_op10_no3/Chopin_op10_no3_p07         0.0000   0.0000   0.0000   0.0000   0.0062
+asap/Transcendental_Etudes_3/Huang14M              0.0122   0.0122   0.0087   0.0035   0.1667
+vienna/Mozart_K331_1st-mov/Mozart_K331_1st-mov_p   0.0056   0.0056   0.0056   0.0056   0.0500
+vienna/Schubert_D783_no15/Schubert_D783_no15_p12   0.0268   0.0312   0.0223   0.0000   0.0491
+vienna/Chopin_op38/Chopin_op38_p20                 0.1510   0.1708   0.0198   0.0000   0.4406
+v8 vs v7: better 16 worse 0 tie 4

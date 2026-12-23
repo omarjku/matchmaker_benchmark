@@ -1,0 +1,9 @@
+target yoko-kanno-midi-v3cand: mean 0.00556, mass 108.7 beats over 19533 onsets; 10 references
+reference envelope (best reference per onset, hindsight): mean 0.00274
+  onsets where every reference errs > 0.1: 0.0037 of onsets, hold 57.8% of target mass
+  onsets where every reference errs > 0.5: 0.0018 of onsets, hold 48.0% of target mass
+  onsets where every reference errs > 1.0: 0.0007 of onsets, hold 23.9% of target mass
+  target mass not explained by the envelope, sum max(0, e - env): 58.0 beats
+  piece 14: target mass 73.2, envelope mass there 48.0
+  piece 15: target mass 9.5, envelope mass there 3.0
+  piece 4: target mass 7.2, envelope mass there 0.6

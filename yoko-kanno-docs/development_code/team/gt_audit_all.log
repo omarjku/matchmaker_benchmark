@@ -1,0 +1,69 @@
+631 recordings
+dev_nasap              {'TRUSTED': 257, 'REVIEW': 11}
+dev_new                {'TRUSTED': 82, 'REVIEW': 2, 'BAD': 2}
+sealed1_non_robust     {'TRUSTED': 4, 'REVIEW': 1}
+sealed1_real           {'TRUSTED': 163, 'REVIEW': 24, 'BAD': 4}
+sealed1_robust         {'TRUSTED': 45, 'REVIEW': 15, 'BAD': 1}
+valid                  {'TRUSTED': 19, 'BAD': 1}
+  BAD     sealed1_real     jiang2023__TheBlues-15                        27% -20ms 
+  BAD     dev_new          jiang2023__OverTheWaves-08                    51% -20ms 
+  BAD     dev_new          kraisler__05                                  57% +0ms 
+  BAD     sealed1_robust   synth__asap__Ballade_2__Sham05                70% +20ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_12__HouKimberly03M         71% +0ms 
+  REVIEW  sealed1_robust   Etudes_de_Paganini_2_La_campanella__Gasanov02 72% +20ms 
+  REVIEW  sealed1_robust   _Etudes_de_Paganini_2_La_campanella__Sychev03 75% +0ms 
+  REVIEW  sealed1_robust   an_Etudes_de_Paganini_2_La_campanella__Yoon02 75% +20ms 
+  REVIEW  sealed1_real     asap__Ballade_2__GarritsonL04M                75% +0ms 
+  REVIEW  sealed1_robust   synth__asap__Sonatas_5__TET02                 75% +0ms 
+  REVIEW  sealed1_robust   tudes_de_Paganini_2_La_campanella__Albright04 75% +0ms 
+  REVIEW  dev_new          benetos2012__Disklavier_04_G1_B3              76% -20ms 
+  REVIEW  sealed1_real     asap__Sonata_3_4th__HuangSW06M                76% +0ms 
+  REVIEW  sealed1_real     asap__Ballade_2__Min06M                       76% +0ms 
+  REVIEW  sealed1_real     asap__Ballade_2__Jin07M                       76% +0ms 
+  REVIEW  dev_new          cc__Beethoven__Piano_Sonatas__29-2__ChowK03   77% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_11__Lisiecki07M            77% +0ms 
+  REVIEW  sealed1_robust   synth__asap__Ballade_2__KIM_J04               77% +0ms 
+  REVIEW  sealed1_real     asap__Sonata_3_4th__GarritsonL11M             77% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_12__LuA04M                 78% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_10_8__Tetzloff07M             79% +0ms 
+  REVIEW  sealed1_real     Etudes_de_Paganini_2_La_campanella__ZhangH07M 79% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_11__Richardson_2013_08M    79% +0ms 
+  REVIEW  sealed1_robust   _Etudes_de_Paganini_2_La_campanella__SEBAST02 79% +0ms 
+  REVIEW  sealed1_real     asap__Sonatas_5__Yeletskiy07M                 79% +0ms 
+  REVIEW  sealed1_real     n_Etudes_de_Paganini__2_La_campanella__KanM06 80% +0ms 
+  REVIEW  dev_nasap        _de_Paganini_6_Theme_and_Variations__WangA07M 80% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_11__KimSuyeon03M           80% +0ms 
+  REVIEW  sealed1_real     cc__Schumann__Kreisleriana__7__JohannsonP08   80% +0ms 
+  REVIEW  sealed1_real     cc__Liszt__Ballade_2__Sham05                  80% -20ms 
+  REVIEW  sealed1_real     asap__Sonatas_5__GarritsonL06M                80% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_11__KyykhynenT10M          81% +0ms 
+  REVIEW  sealed1_real     an_Etudes_de_Paganini_2_La_campanella__Lin07M 81% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_12__BorickC04M             81% +0ms 
+  REVIEW  sealed1_real     n_Etudes_de_Paganini_2_La_campanella__Yang05M 81% +0ms 
+  REVIEW  sealed1_robust   ran_Etudes_de_Paganini_2_La_campanella__Lin02 81% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_11__Shychko03M             81% +0ms 
+  REVIEW  sealed1_robust   synth__asap__Sonata_3_4th__HONG08             82% +0ms 
+  REVIEW  sealed1_real     n_Etudes_de_Paganini_2_La_campanella__LiuC05M 82% +0ms 
+  REVIEW  sealed1_robust   synth__asap__Sonatas_5__Na03                  82% +0ms 
+  REVIEW  sealed1_robust   synth__asap__Islamey__Gorucan03               82% +20ms 
+  REVIEW  sealed1_robust   synth__asap__Islamey__Shelest03               82% +0ms 
+  REVIEW  dev_nasap        asap__Etudes_op_25_11__Sham02M                82% +0ms 
+  REVIEW  sealed1_real     udes_de_Paganini_2_La_campanella__Levitsky06M 83% +0ms 
+  REVIEW  sealed1_robust   synth__asap__Islamey__Cho05                   83% +0ms 
+  BAD     sealed1_real     jiang2023__LavendersBlue-03                   83% -40ms 
+  REVIEW  sealed1_real     jiang2023__TheEntertainer-03                  83% -20ms 
+  REVIEW  sealed1_real     asap__Sonatas_5__FaB05M                       84% +0ms 
+  REVIEW  sealed1_real     _Etudes_de_Paganini_2_La_campanella__BuiJL03M 84% +0ms 
+  REVIEW  sealed1_real     n_Etudes_de_Paganini_2_La_campanella__MunA08M 84% +0ms 
+  REVIEW  sealed1_robust   ran_Etudes_de_Paganini_2_La_campanella__Hao03 84% +0ms 
+  REVIEW  sealed1_real     asap__Islamey__CHEN10M                        84% +0ms 
+  REVIEW  sealed1_non_robust synth__asap__Sonatas_5__FALIKS06              84% +0ms 
+  REVIEW  sealed1_real     asap__Sonatas_5__Na07M                        85% +0ms 
+  REVIEW  sealed1_robust   _Etudes_de_Paganini_2_La_campanella__HUAN_J03 85% +0ms 
+  REVIEW  sealed1_real     cc__Schumann__Kreisleriana__7__ParkJH10       85% +0ms 
+  REVIEW  sealed1_real     cc__Chopin__Sonata_2__2nd__KaszoS14           85% +0ms 
+  REVIEW  sealed1_real     asap__Islamey__Na08M                          85% +0ms 
+  BAD     sealed1_real     jiang2023__LavendersBlue-08                   85% -40ms 
+  BAD     sealed1_real     jiang2023__LavendersBlue-11                   90% -40ms 
+  BAD     valid            _Mozart_K331_1st-mov__Mozart_K331_1st-mov_p13 90% +40ms 
+done

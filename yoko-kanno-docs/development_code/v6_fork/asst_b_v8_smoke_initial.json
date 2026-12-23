@@ -1,0 +1,24 @@
+{
+    "mean_b": 0.0098,
+    "median_b": 0.0,
+    "std_b": 0.1515,
+    "accuracy_0.05b": 0.9942,
+    "accuracy_0.1b": 0.9942,
+    "accuracy_0.3b": 0.9962,
+    "accuracy_0.5b": 0.9962,
+    "accuracy_1b": 0.9962,
+    "accuracy_2b": 0.9962,
+    "skewness": -16.0536,
+    "kurtosis": 258.873,
+    "smoothness": -22.7819,
+    "rtf": 0.2572,
+    "tracked": true,
+    "max_deviation": 0.0,
+    "n_failed_segments": 0,
+    "tracking_criterion": {
+        "error_unit": "musical_beat",
+        "threshold": 1.0,
+        "window_duration": 30.0
+    },
+    "used_estimated_bpm": false
+}

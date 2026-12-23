@@ -1,0 +1,107 @@
+[
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "clean",
+  "method": "pthmm",
+  "mean_b": 0.006932889628397116,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "clean",
+  "method": "dannenberg",
+  "mean_b": 0.00028164081166073287,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "clean",
+  "method": "yoko-kanno",
+  "mean_b": 0.00028164081166073287,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "wrong",
+  "method": "pthmm",
+  "mean_b": 0.025790349417637273,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "wrong",
+  "method": "dannenberg",
+  "mean_b": 0.02480003185094871,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "wrong",
+  "method": "yoko-kanno",
+  "mean_b": 0.02480003185094871,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "extra",
+  "method": "pthmm",
+  "mean_b": 0.010468663338879644,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "extra",
+  "method": "dannenberg",
+  "mean_b": 0.000952454148639897,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "extra",
+  "method": "yoko-kanno",
+  "mean_b": 0.000952454148639897,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "pause",
+  "method": "pthmm",
+  "mean_b": 0.0074875207986688855,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "pause",
+  "method": "dannenberg",
+  "mean_b": 0.0008362719819325022,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "pause",
+  "method": "yoko-kanno",
+  "mean_b": 0.0008362719819325022,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "skip",
+  "method": "pthmm",
+  "mean_b": 0.35906655386350816,
+  "tracked": true
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "skip",
+  "method": "dannenberg",
+  "mean_b": 61.104052040514354,
+  "tracked": false
+ },
+ {
+  "piece": "batik/kv279_3/kv279_3",
+  "kind": "skip",
+  "method": "yoko-kanno",
+  "mean_b": 0.5007049371866198,
+  "tracked": true
+ }
+]

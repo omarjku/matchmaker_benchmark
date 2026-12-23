@@ -1,0 +1,21 @@
+musicnet__1735__schub_D959-4 ['non_monotone_gt'] {'confirmed': 0.9336, 'median_ms': 0.0, 'notes_checked': 6601, 'verdict': 'TRUSTED', 'secondary_confirmed': 0.6357, 'secondary_median_ms': -20.0, 'secondary_notes_checked': 6931, 'quarantined': False}
+proportion of v8 absolute error mass 0.744803861820766
+time and label range 2.527083333333333 706.8791666666666 0.0 1587.0
+counts and mass [(1, 177, 48454.150000024), (10, 59, 48300.091666696), (50, 57, 48279.766666696), (100, 57, 48279.766666696), (500, 57, 48279.766666696), (1000, 0, 0.0)]
+v6 count, first/last, median signed gap, consecutive 57 89.56770833333333 95.871875 847.0 True
+v7 count, first/last, median signed gap, consecutive 57 89.56770833333333 95.871875 847.0 True
+stamp count, first/last, median signed gap, consecutive 57 89.56770833333333 95.871875 847.0 True
+v8 count, first/last, median signed gap, consecutive 57 89.56770833333333 95.871875 847.0 True
+t gt v6 v7 stamp v8 near jump and return
+[[  89.15104  192.       192.       192.       192.       192.     ]
+ [  89.56771  193.      1041.66667 1041.66667 1041.325   1041.325  ]
+ [  89.72708  193.66667 1042.      1042.      1042.      1042.     ]
+ [  95.775    206.66667 1051.66667 1051.66667 1051.66667 1052.325  ]
+ [  95.87188  207.      1051.66667 1051.66667 1051.66667 1052.     ]
+ [  95.90312  207.       207.       207.       207.325    207.325  ]]
+all annotations retained in primary results. Diagnostic only: removal of highest-mass recording, MAE v6 v7 stamp v8
+[0.08079617441430736, 0.0756766821447367, 0.07799011067123424, 0.07747559598337504]
+all-data differences in absolute beat mass, v8 minus v7
+bpsd 303.80718750000113
+musicnet 84.87708337675794
+pooled 388.68427087675906

@@ -1,0 +1,6 @@
+RF features class_weight=None: macroF1=0.417 acc=0.691
+RF features class_weight=balanced: macroF1=0.558 acc=0.720
+CNN baseline recipe seed=0: macroF1=0.329 acc=0.545 (679s)
+CNN baseline recipe seed=1: macroF1=0.299 acc=0.524 (578s)
+CNN weighted+probavg+F1-ckpt seed=0: macroF1=0.395 acc=0.573 (588s)
+CNN weighted+probavg+F1-ckpt seed=1: macroF1=0.391 acc=0.496 (592s)

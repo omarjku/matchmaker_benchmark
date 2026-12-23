@@ -1,0 +1,32 @@
+=== FINAL SEALED TEST RUN (257 recordings across 3 sealed sets) ===
+  progress  25/257 (5.1s, main_rss=265MB)
+  progress  50/257 (11.0s, main_rss=265MB)
+  progress  75/257 (13.2s, main_rss=266MB)
+  progress 100/257 (18.3s, main_rss=266MB)
+  progress 125/257 (23.5s, main_rss=266MB)
+  progress 150/257 (24.7s, main_rss=267MB)
+  progress 175/257 (28.1s, main_rss=267MB)
+  progress 200/257 (29.8s, main_rss=267MB)
+  progress 225/257 (35.5s, main_rss=268MB)
+  progress 250/257 (42.0s, main_rss=269MB)
+  progress 257/257 (43.1s, main_rss=269MB)
+
+Set / Dataset                            n   notes | Prev mean Froz mean   Delta | Prev@0.1 Froz@0.1 |   Prev tracked   Froz tracked
+------------------------------------------------------------------------------------------------------------------------------------
+split.json test (real, nASAP)          101  133939 |    6.1373    0.5721 -90.7% |    0.839    0.854 | 94/101 (93.1%) 94/101 (93.1%)
+split_new.json test (real, ALL)         90   48807 |    0.3832    0.4633 +20.9% |    0.809    0.816 |  86/90 (95.6%)  86/90 (95.6%)
+  chopin_cleaned                        34   43550 |    0.4035    0.5073 +25.7% |    0.795    0.801 |  31/34 (91.2%)  31/34 (91.2%)
+  jiang2023                             42    2600 |    0.3438    0.1277 -62.9% |    0.962    0.962 |  41/42 (97.6%)  41/42 (97.6%)
+  kraisler                              10    1957 |    0.0843    0.0689 -18.3% |    0.880    0.899 | 10/10 (100.0%) 10/10 (100.0%)
+  benetos2012                            4     700 |    0.1002    0.0758 -24.4% |    0.913    0.937 |   4/4 (100.0%)   4/4 (100.0%)
+ALL REAL SEALED (split + split_new)    191  182746 |    4.6005    0.5431 -88.2% |    0.831    0.844 | 180/191 (94.2%) 180/191 (94.2%)
+synth test (SYNTHESIZED, ALL)           66  125481 |    7.5182    0.7062 -90.6% |    0.763    0.789 |  56/66 (84.8%)  58/66 (87.9%)
+  synth robust_alignment=1              61  117654 |    7.1769    0.6729 -90.6% |    0.758    0.785 |  52/61 (85.2%)  54/61 (88.5%)
+  synth_musescore_grand                 18   26761 |    4.5804    1.2062 -73.7% |    0.771    0.791 |  14/18 (77.8%)  14/18 (77.8%)
+  synth_salamander_grand                19   39757 |   19.8401    0.6370 -96.8% |    0.751    0.778 |  16/19 (84.2%)  18/19 (94.7%)
+  synth_upright_kw                      15   26139 |    0.8987    0.8859  -1.4% |    0.738    0.765 |  14/15 (93.3%)  13/15 (86.7%)
+  synth_ydp_grand                       14   32824 |    0.2601    0.2394  -8.0% |    0.790    0.820 |  12/14 (85.7%)  13/14 (92.9%)
+
+Finished 257 recordings in 43.2s (maxrss=270MB).
+Appended sealed results table to <project>/experiments/team/RESULTS.md
+Saved per-piece audit to <project>/experiments/team/sealed_run_results.json

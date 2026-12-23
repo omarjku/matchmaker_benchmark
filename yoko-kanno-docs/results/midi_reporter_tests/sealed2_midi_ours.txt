@@ -1,0 +1,37 @@
+SEALED TEST 2 MIDI — ONE-SHOT EVALUATION
+Timestamp UTC: 2026-12-21T12:58:04Z
+sealed2_midi SHA256SUMS.txt: VERIFIED (650 files)
+v1 (yoko-kanno-midi-v1) SHAs: {"metadata.yaml": "76858b31b2c15586e587e94088d93e265cd7d7fdec5cc241af4d67823598cdfc", "solution.py": "9ec6ed89d228cfa869ba03b95647389d351009688e2df36d1534e5d4b866bfee"}
+v2 (yoko-kanno-midi-v2) SHAs: {"metadata.yaml": "96bdebfb153d544fc52df834a3f7f65f9580e8352032b0a9ae28a0574f5890da", "requirements.txt": "29ca05478e04de721812942acde97ee17e03dbf90f2b3076da87bc7d4e8574e4", "si_midi_online.py": "44899aa74c58bda30d57e40783afadcac2af9a90d74cfdc1148e42bbd8d7502d", "solution.py": "842ae2780650653630cf89935c06bb95248285c786ddfcb8e6eb3551c5c46768"}
+v3 (yoko-kanno-midi-v3) SHAs: {"metadata.yaml": "e7f3f2e2b7eb7f11fdb20b02cb628a62aff353c8882c062306fb6bc37e1d7198", "nid.py": "66311f1a17cc4a50cb83ed7a69c1381682d874d27867d0a0ae1630c537049c0c", "requirements.txt": "29ca05478e04de721812942acde97ee17e03dbf90f2b3076da87bc7d4e8574e4", "si_midi_online.py": "44899aa74c58bda30d57e40783afadcac2af9a90d74cfdc1148e42bbd8d7502d", "solution.py": "2c4cc06ac47834b3416aafa01e34411223f6d5d75d278df9ef25043e20d4cea0"}
+Scoring: official 30 s onset-wise forward window, threshold 0.1 musical beat, pooled mean_b, acc@0.1.
+Bootstrap: 10,000 resamples, seed=42; gain = mean_b(A) - mean_b(B) (positive = B better).
+
+=== PRIMARY (blind MusicNet TRUSTED, 76 pcs; 3 quarantined skipped) ===
+  v1: tracked= 66/76  mean_b=0.33327  tr_mean=0.24571  acc@0.05=0.8989  acc@0.1=0.9038  acc@0.5=0.9625  rtf=0.00026
+      lost (10): [('musicnet__1750__schub_D845-2', 48.0, 3.92457), ('musicnet__1758__schub_D958-2', 0.1667, 0.03201), ('musicnet__1771__schub_D567-1', 0.25, 0.08727), ('musicnet__1772__schub_D567-2', 0.325, 0.20643), ('musicnet__2410__beeth_son_13-1', 1.0, 0.13685), ('musicnet__2441__beeth_son_29-1', 0.25, 0.10815), ('musicnet__2473__beeth_son_3-4', 0.375, 0.15322), ('musicnet__2487__beeth_son_4-3', 0.3334, 0.17428), ('musicnet__2557__beeth_son_30-3', 0.1667, 0.05291), ('musicnet__2608__beeth_son_16-3', 2.125, 0.20027)]
+  v2: tracked= 70/76  mean_b=0.21937  tr_mean=0.21643  acc@0.05=0.9165  acc@0.1=0.9219  acc@0.5=0.9749  rtf=0.00036
+      lost (6): [('musicnet__1750__schub_D845-2', 0.3167, 0.7081), ('musicnet__1772__schub_D567-2', 0.175, 0.08482), ('musicnet__2410__beeth_son_13-1', 0.5, 0.05004), ('musicnet__2473__beeth_son_3-4', 0.375, 0.13177), ('musicnet__2557__beeth_son_30-3', 0.1666, 0.04065), ('musicnet__2608__beeth_son_16-3', 0.25, 0.11301)]
+  v3: tracked= 69/76  mean_b=0.22986  tr_mean=0.23312  acc@0.05=0.9094  acc@0.1=0.9144  acc@0.5=0.9696  rtf=0.00039
+      lost (7): [('musicnet__1750__schub_D845-2', 0.35, 0.71769), ('musicnet__1772__schub_D567-2', 0.175, 0.09584), ('musicnet__2410__beeth_son_13-1', 0.5, 0.05053), ('musicnet__2441__beeth_son_29-1', 0.125, 0.10461), ('musicnet__2473__beeth_son_3-4', 0.375, 0.13611), ('musicnet__2557__beeth_son_30-3', 0.1667, 0.04704), ('musicnet__2608__beeth_son_16-3', 0.25, 0.12608)]
+  v1-v2 mean_b gain: +0.11390 (+34.2% vs v1) | by-rec 95% CI [+0.01319, +0.32225] | by-comp (69) 95% CI [+0.01307, +0.33141]
+  v2-v1 acc@0.1 gain: +0.01806 | by-rec 95% CI [+0.01324, +0.02332] | by-comp 95% CI [+0.01335, +0.02355]
+  v1-v3 mean_b gain: +0.10340 (+31.0% vs v1) | by-rec 95% CI [+0.00211, +0.31251] | by-comp (69) 95% CI [+0.00204, +0.32141]
+  v3-v1 acc@0.1 gain: +0.01060 | by-rec 95% CI [+0.00600, +0.01583] | by-comp 95% CI [+0.00609, +0.01613]
+  v2-v3 mean_b gain: -0.01049 (-4.8% vs v2) | by-rec 95% CI [-0.01441, -0.00731] | by-comp (69) 95% CI [-0.01458, -0.00725]
+  v3-v2 acc@0.1 gain: -0.00747 | by-rec 95% CI [-0.00903, -0.00597] | by-comp 95% CI [-0.00881, -0.00609]
+
+=== SECONDARY (partly blind nASAP test, 101 pcs: 83 TRUSTED / 18 REVIEW) ===
+  v1: tracked= 96/101  mean_b=0.54125  tr_mean=0.09273  acc@0.05=0.9526  acc@0.1=0.9527  acc@0.5=0.9638  rtf=0.00029
+      lost (5): [('asap__Piano_Sonatas_16-2__LuoJ04M', 2.6667, 0.09603), ('asap__Sonatas_5__FaB05M', 24.0, 23.62537), ('asap__Sonatas_5__GarritsonL06M', 24.0, 23.58493), ('asap__Sonatas_5__Na07M', 24.0, 23.56742), ('asap__Sonatas_5__Yeletskiy07M', 24.0, 23.59601)]
+  v2: tracked= 96/101  mean_b=0.51022  tr_mean=0.06092  acc@0.05=0.9536  acc@0.1=0.9537  acc@0.5=0.9675  rtf=0.00037
+      lost (5): [('asap__Piano_Sonatas_16-2__LuoJ04M', 1.5833, 0.06844), ('asap__Sonatas_5__FaB05M', 24.0, 23.63362), ('asap__Sonatas_5__GarritsonL06M', 24.0, 23.59622), ('asap__Sonatas_5__Na07M', 24.0, 23.57175), ('asap__Sonatas_5__Yeletskiy07M', 24.0, 23.59643)]
+  v3: tracked= 96/101  mean_b=0.50753  tr_mean=0.05849  acc@0.05=0.9586  acc@0.1=0.9587  acc@0.5=0.9688  rtf=0.00039
+      lost (5): [('asap__Piano_Sonatas_16-2__LuoJ04M', 1.5833, 0.06937), ('asap__Sonatas_5__FaB05M', 24.0, 23.5935), ('asap__Sonatas_5__GarritsonL06M', 24.0, 23.58031), ('asap__Sonatas_5__Na07M', 24.0, 23.56338), ('asap__Sonatas_5__Yeletskiy07M', 24.0, 23.58696)]
+  v1-v2 mean_b gain: +0.03103 (+5.7% vs v1) | by-rec 95% CI [+0.01350, +0.05086] | by-comp (37) 95% CI [-0.00087, +0.07980]
+  v2-v1 acc@0.1 gain: +0.00102 | by-rec 95% CI [-0.00078, +0.00299] | by-comp 95% CI [-0.00242, +0.00496]
+  v1-v3 mean_b gain: +0.03371 (+6.2% vs v1) | by-rec 95% CI [+0.01602, +0.05379] | by-comp (37) 95% CI [+0.00087, +0.08299]
+  v3-v1 acc@0.1 gain: +0.00599 | by-rec 95% CI [+0.00359, +0.00858] | by-comp 95% CI [+0.00077, +0.01144]
+  v2-v3 mean_b gain: +0.00268 (+0.5% vs v2) | by-rec 95% CI [+0.00157, +0.00395] | by-comp (37) 95% CI [+0.00103, +0.00416]
+  v3-v2 acc@0.1 gain: +0.00497 | by-rec 95% CI [+0.00339, +0.00656] | by-comp 95% CI [+0.00206, +0.00713]
+

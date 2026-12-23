@@ -1,0 +1,2 @@
+prefix check ok: 48 prefixes, 51511 outputs identical
+streaming check ok: 3 pieces, one note-on at a time == batch

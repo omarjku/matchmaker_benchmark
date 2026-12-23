@@ -1,0 +1,5 @@
+asap__Transcendental_Etudes_10__CaoJ03M 2098 v8 and order MAE [0.06928828 0.06901024] sum [145.36680365 144.78348017] first10 [4.16666746 4.00000048] max window [0. 0.]
+vienna__Chopin_op10_no3__Chopin_op10_no3_p07 162 v8 and order MAE [0. 0.] sum [0. 0.] first10 [0. 0.] max window [0. 0.]
+vienna__Schubert_D783_no15__Schubert_D783_no15_p12 112 v8 and order MAE [0.02232143 0.02232143] sum [2.5 2.5] first10 [0. 0.] max window [0. 0.]
+vienna__Chopin_op38__Chopin_op38_p20 202 v8 and order MAE [0.01980198 0.01980198] sum [4. 4.] first10 [0. 0.] max window [0. 0.]
+targeted only 4 [0.05900031 0.05877369]

@@ -1,0 +1,127 @@
+Mon Dec 21 13:48:38 CET 2026
+v7_submission SHA256 9 OK
+v8_submission SHA256 9 OK
+v6 SHA256 c825c5c21499fed4f1854819634e3c6ae06954b5a36d620746d4b9fef10aad67 metadata.yaml OK
+v6 SHA256 be7f39c9533dde867ff9441223aa95cc4b0dbcace1e12a8b8520d1e5fd4987d9 asst_c_online.py OK
+v6 SHA256 c414e5ffb2011ff561bf5e857a94ab4b270f351d69f33a61587f99895975a6d6 piano_cnn.npz OK
+v6 SHA256 3804e13ab05276b4e2b47fbc326a01e08b0cd363987007d63bd464bd0ac9abdd piano_cnn.py OK
+v6 SHA256 29ca05478e04de721812942acde97ee17e03dbf90f2b3076da87bc7d4e8574e4 requirements.txt OK
+v6 SHA256 017e13a8520e4a77e71c739ed3069e6b5cc9ebfe221a54d3ed3ede63c514cd7d si_online.py OK
+v6 SHA256 b5ab6d8fc9b7ba07283847e26ff01e94d01391aff48c565b71f434e9fec962af solution.py OK
+stamp SHA256 bf10d80f1b29883ea3d80dc97ac175b0c0d572ba227315fe3dada253933d2e45 py OK
+stamp SHA256 970135d4b2b908ae9677a58ed7773cdc8bf82b734ca7defa220f1f8077437bb3 npz OK
+mode run librosa 1.0.1 numpy 2.5.5 versions ['v6', 'v7', 'stamp', 'v8']
+manifest 31136016bbe4c93bab7bea831b42c6b091a8d127138b0648604c0103fcd49034 and 432 eligible cache digests OK
+bpsd 32 recordings 8 groups 21116 primary annotations per manifest
+musicnet 76 recordings 69 groups 200796 primary annotations per manifest
+pooled 108 recordings 70 groups 221912 primary annotations per manifest
+1 108 bpsd__Beethoven_Op010No2-01_AS35 534 elapsed 5.8 peak RSS MB 625.3
+2 108 bpsd__Beethoven_Op010No2-01_FG58 534 elapsed 6.5 peak RSS MB 821.1
+3 108 bpsd__Beethoven_Op010No2-01_FJ62 534 elapsed 7.2 peak RSS MB 981.4
+4 108 bpsd__Beethoven_Op010No2-01_WK64 534 elapsed 7.9 peak RSS MB 1071.7
+5 108 bpsd__Beethoven_Op014No1-01_AS35 884 elapsed 8.9 peak RSS MB 1129.6
+6 108 bpsd__Beethoven_Op014No1-01_FG58 884 elapsed 9.8 peak RSS MB 1129.6
+7 108 bpsd__Beethoven_Op014No1-01_FJ62 884 elapsed 10.7 peak RSS MB 1129.6
+8 108 bpsd__Beethoven_Op014No1-01_WK64 884 elapsed 11.8 peak RSS MB 1129.6
+9 108 bpsd__Beethoven_Op027No1-01_AS35 348 elapsed 12.4 peak RSS MB 1129.6
+10 108 bpsd__Beethoven_Op027No1-01_FG58 348 elapsed 12.9 peak RSS MB 1129.6
+11 108 bpsd__Beethoven_Op027No1-01_FJ62 348 elapsed 13.5 peak RSS MB 1129.6
+12 108 bpsd__Beethoven_Op027No1-01_WK64 348 elapsed 14.0 peak RSS MB 1129.6
+13 108 bpsd__Beethoven_Op027No2-01_AS35 138 elapsed 14.4 peak RSS MB 1129.6
+14 108 bpsd__Beethoven_Op027No2-01_FG58 138 elapsed 14.8 peak RSS MB 1139.3
+15 108 bpsd__Beethoven_Op027No2-01_FJ62 138 elapsed 15.3 peak RSS MB 1141.9
+16 108 bpsd__Beethoven_Op027No2-01_WK64 138 elapsed 15.7 peak RSS MB 1142.1
+17 108 bpsd__Beethoven_Op049No1-01_AS35 284 elapsed 16.1 peak RSS MB 1142.1
+18 108 bpsd__Beethoven_Op049No1-01_FG58 284 elapsed 16.5 peak RSS MB 1142.1
+19 108 bpsd__Beethoven_Op049No1-01_FJ62 284 elapsed 17.0 peak RSS MB 1142.1
+20 108 bpsd__Beethoven_Op049No1-01_WK64 284 elapsed 17.3 peak RSS MB 1142.1
+21 108 bpsd__Beethoven_Op049No2-01_AS35 346 elapsed 17.8 peak RSS MB 1142.1
+22 108 bpsd__Beethoven_Op049No2-01_FG58 346 elapsed 18.3 peak RSS MB 1142.1
+23 108 bpsd__Beethoven_Op049No2-01_FJ62 346 elapsed 18.9 peak RSS MB 1142.1
+24 108 bpsd__Beethoven_Op049No2-01_WK64 346 elapsed 19.4 peak RSS MB 1142.1
+25 108 bpsd__Beethoven_Op079-01_AS35 1113 elapsed 20.6 peak RSS MB 1142.1
+26 108 bpsd__Beethoven_Op079-01_FG58 1113 elapsed 21.7 peak RSS MB 1142.1
+27 108 bpsd__Beethoven_Op079-01_FJ62 1113 elapsed 22.7 peak RSS MB 1142.1
+28 108 bpsd__Beethoven_Op079-01_WK64 1113 elapsed 23.7 peak RSS MB 1142.1
+29 108 bpsd__Beethoven_Op106-01_AS35 1632 elapsed 25.5 peak RSS MB 1142.1
+30 108 bpsd__Beethoven_Op106-01_FG58 1632 elapsed 27.1 peak RSS MB 1142.1
+31 108 bpsd__Beethoven_Op106-01_FJ62 1632 elapsed 28.8 peak RSS MB 1340.6
+32 108 bpsd__Beethoven_Op106-01_WK64 1632 elapsed 30.5 peak RSS MB 1340.6
+33 108 musicnet__1733__schub_D959-2 2176 elapsed 32.0 peak RSS MB 1340.6
+34 108 musicnet__1734__schub_D959-3 2793 elapsed 33.4 peak RSS MB 1340.6
+35 108 musicnet__1735__schub_D959-4 6601 elapsed 37.6 peak RSS MB 1340.6
+36 108 musicnet__1749__schub_D845-1 5220 elapsed 40.2 peak RSS MB 1340.6
+37 108 musicnet__1750__schub_D845-2 6076 elapsed 43.5 peak RSS MB 1340.6
+38 108 musicnet__1751__schub_D845-3 4176 elapsed 45.3 peak RSS MB 1340.6
+39 108 musicnet__1752__schub_D845-4 3709 elapsed 47.3 peak RSS MB 1340.6
+40 108 musicnet__1755__schub_D784-2 1182 elapsed 47.9 peak RSS MB 1340.6
+41 108 musicnet__1756__schub_D784-3 3246 elapsed 49.7 peak RSS MB 1340.6
+42 108 musicnet__1757__schub_D958-1 6399 elapsed 52.9 peak RSS MB 1340.6
+43 108 musicnet__1758__schub_D958-2 2691 elapsed 54.2 peak RSS MB 1340.6
+44 108 musicnet__1759__schub_D958-3 1667 elapsed 55.0 peak RSS MB 1340.6
+45 108 musicnet__1760__schub_D958-4 7059 elapsed 58.4 peak RSS MB 1340.6
+46 108 musicnet__1764__schub_D935-2 2630 elapsed 59.7 peak RSS MB 1340.6
+47 108 musicnet__1766__schub_D935-4 4526 elapsed 62.2 peak RSS MB 1340.6
+48 108 musicnet__1771__schub_D567-1 5719 elapsed 65.7 peak RSS MB 1340.6
+49 108 musicnet__1772__schub_D567-2 2181 elapsed 66.7 peak RSS MB 1340.6
+50 108 musicnet__1773__schub_D567-3 1505 elapsed 67.6 peak RSS MB 1340.6
+51 108 musicnet__1775__schub_D850-1 7207 elapsed 71.1 peak RSS MB 1340.6
+52 108 musicnet__1776__schub_D850-2 4878 elapsed 73.6 peak RSS MB 1340.6
+53 108 musicnet__1777__schub_D850-3 6118 elapsed 91.7 peak RSS MB 1340.6
+54 108 musicnet__2200__bach_bwv_861_fugue 740 elapsed 92.2 peak RSS MB 1340.6
+55 108 musicnet__2201__bach_bwv_861_prelude 705 elapsed 92.8 peak RSS MB 1340.6
+56 108 musicnet__2207__bach_bwv_855_fugue 804 elapsed 93.3 peak RSS MB 1340.6
+57 108 musicnet__2208__bach_bwv_855_prelude 1184 elapsed 94.1 peak RSS MB 1340.6
+58 108 musicnet__2209__bach_bwv_849_fugue 1275 elapsed 95.1 peak RSS MB 1340.6
+59 108 musicnet__2210__bach_bwv_849_prelude 710 elapsed 95.9 peak RSS MB 1340.6
+60 108 musicnet__2213__bach_bwv_847_fugue 746 elapsed 96.6 peak RSS MB 1340.6
+61 108 musicnet__2214__bach_bwv_847_prelude 1091 elapsed 97.4 peak RSS MB 1340.6
+62 108 musicnet__2224__bach_bwv_852_fugue 919 elapsed 98.1 peak RSS MB 1340.6
+63 108 musicnet__2225__bach_bwv_852_prelude 1392 elapsed 99.3 peak RSS MB 1340.6
+64 108 musicnet__2228__bach_bwv_851_prelude 780 elapsed 100.0 peak RSS MB 1340.6
+65 108 musicnet__2300__bach_bwv_853_prelude 709 elapsed 100.7 peak RSS MB 1340.6
+66 108 musicnet__2302__bach_bwv_850_fugue 758 elapsed 101.3 peak RSS MB 1340.6
+67 108 musicnet__2303__bach_bwv_850_prelude 701 elapsed 102.0 peak RSS MB 1340.6
+68 108 musicnet__2304__bach_bwv_859_fugue 820 elapsed 102.7 peak RSS MB 1340.6
+69 108 musicnet__2305__bach_bwv_859_prelude 619 elapsed 103.1 peak RSS MB 1340.6
+70 108 musicnet__2343__beeth_son_14-1 1116 elapsed 104.3 peak RSS MB 1340.6
+71 108 musicnet__2346__beeth_son_14-1 1115 elapsed 105.4 peak RSS MB 1340.6
+72 108 musicnet__2350__beeth_son_14-1 1109 elapsed 106.5 peak RSS MB 1340.6
+73 108 musicnet__2357__beeth_son_15-2 2359 elapsed 108.1 peak RSS MB 1340.6
+74 108 musicnet__2358__beeth_son_15-3 1185 elapsed 108.8 peak RSS MB 1340.6
+75 108 musicnet__2373__beeth_son_19-1 1737 elapsed 110.1 peak RSS MB 1340.6
+76 108 musicnet__2374__beeth_son_19-2 1985 elapsed 111.4 peak RSS MB 1340.6
+77 108 musicnet__2410__beeth_son_13-1 2026 elapsed 112.6 peak RSS MB 1340.6
+78 108 musicnet__2411__beeth_son_13-2 1334 elapsed 113.4 peak RSS MB 1340.6
+79 108 musicnet__2423__beeth_son_1-2 1337 elapsed 114.3 peak RSS MB 1340.6
+80 108 musicnet__2424__beeth_son_1-3 1567 elapsed 115.3 peak RSS MB 1340.6
+81 108 musicnet__2441__beeth_son_29-1 8018 elapsed 119.6 peak RSS MB 1340.6
+82 108 musicnet__2472__beeth_son_3-3 2287 elapsed 120.9 peak RSS MB 1340.6
+83 108 musicnet__2473__beeth_son_3-4 4173 elapsed 123.0 peak RSS MB 1340.6
+84 108 musicnet__2486__beeth_son_4-2 1463 elapsed 123.9 peak RSS MB 1340.6
+85 108 musicnet__2487__beeth_son_4-3 2903 elapsed 125.5 peak RSS MB 1340.6
+86 108 musicnet__2488__beeth_son_4-4 3962 elapsed 127.9 peak RSS MB 1340.6
+87 108 musicnet__2490__beeth_son_4-2 1443 elapsed 128.9 peak RSS MB 1340.6
+88 108 musicnet__2491__beeth_son_4-3 2925 elapsed 130.4 peak RSS MB 1340.6
+89 108 musicnet__2492__beeth_son_4-4 4030 elapsed 132.8 peak RSS MB 1340.6
+90 108 musicnet__2510__beeth_son_2-2 1398 elapsed 134.0 peak RSS MB 1340.6
+91 108 musicnet__2512__beeth_son_2-4 3659 elapsed 136.7 peak RSS MB 1340.6
+92 108 musicnet__2514__beeth_son_2-2 1383 elapsed 137.6 peak RSS MB 1340.6
+93 108 musicnet__2516__beeth_son_2-4 3673 elapsed 140.0 peak RSS MB 1340.6
+94 108 musicnet__2528__beeth_son_5-2 1560 elapsed 141.5 peak RSS MB 1340.6
+95 108 musicnet__2529__beeth_son_5-3 2634 elapsed 142.9 peak RSS MB 1340.6
+96 108 musicnet__2537__beeth_son_20-1 2326 elapsed 144.5 peak RSS MB 1340.6
+97 108 musicnet__2538__beeth_son_20-2 1266 elapsed 145.4 peak RSS MB 1340.6
+98 108 musicnet__2542__beeth_son_28-3 5260 elapsed 148.4 peak RSS MB 1340.6
+99 108 musicnet__2556__beeth_son_30-2 1411 elapsed 149.2 peak RSS MB 1340.6
+100 108 musicnet__2557__beeth_son_30-3 5748 elapsed 152.3 peak RSS MB 1340.6
+101 108 musicnet__2591__beeth_son_12-4 2246 elapsed 153.7 peak RSS MB 1340.6
+102 108 musicnet__2608__beeth_son_16-3 3962 elapsed 156.1 peak RSS MB 1340.6
+103 108 musicnet__2618__beeth_son_6-1 3447 elapsed 158.1 peak RSS MB 1340.6
+104 108 musicnet__2619__beeth_son_6-2 1493 elapsed 158.9 peak RSS MB 1340.6
+105 108 musicnet__2620__beeth_son_6-3 2223 elapsed 160.0 peak RSS MB 1340.6
+106 108 musicnet__2632__beeth_son_10-2 2034 elapsed 161.1 peak RSS MB 1340.6
+107 108 musicnet__2633__beeth_son_10-3 1930 elapsed 162.4 peak RSS MB 1340.6
+108 108 musicnet__2677__beeth_son_9-1 3357 elapsed 164.4 peak RSS MB 1340.6
+sealed pass complete
+Mon Dec 21 13:51:28 CET 2026

@@ -1,0 +1,7 @@
+# The benchmark ignores these names; here they are part of the documentation.
+!results/
+!*.tsv
+!*.log
+__pycache__/
+.*-flow/
+.swarm/

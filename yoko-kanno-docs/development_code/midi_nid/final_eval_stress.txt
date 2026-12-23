@@ -1,0 +1,13 @@
+NID_PARAMS {'W': 8, 'F': 4, 'dt_max': 1.0, 'order': 1}  follower yoko-kanno-midi-v2 (si_midi_online.PARAMS, frozen)
+stress:clean     follower  19/19  0.01480 acc01 0.9746 | +NID  19/19  0.01318 acc01 0.9801 | gain +0.00162 95% CI [+0.00034, +0.00311] (10.9%) | grid floor 0.00066 mono floor 0.00861 | closes 26% of follower-mono gap
+stress:skip_2s   follower  19/19  0.04002 acc01 0.9695 | +NID  19/19  0.03832 acc01 0.9749 | gain +0.00169 95% CI [+0.00032, +0.00324] (4.2%) | grid floor 0.00066 mono floor 0.00869 | closes 5% of follower-mono gap
+stress:skip_4s   follower  19/19  0.11884 acc01 0.9640 | +NID  19/19  0.11631 acc01 0.9694 | gain +0.00253 95% CI [+0.00142, +0.00384] (2.1%) | grid floor 0.00066 mono floor 0.00860 | closes 2% of follower-mono gap
+stress:skip_6s   follower  19/19  0.24313 acc01 0.9590 | +NID  19/19  0.24100 acc01 0.9643 | gain +0.00214 95% CI [+0.00093, +0.00358] (0.9%) | grid floor 0.00067 mono floor 0.00865 | closes 1% of follower-mono gap
+stress:repeat_4_8s follower  19/19  0.24669 acc01 0.9508 | +NID  19/19  0.24677 acc01 0.9561 | gain -0.00008 95% CI [-0.00252, +0.00214] (-0.0%) | grid floor 0.00064 mono floor 0.10107 | closes -0% of follower-mono gap
+stress:wrong_pitch_5pct follower  19/19  0.03535 acc01 0.9230 | +NID  19/19  0.03614 acc01 0.9284 | gain -0.00079 95% CI [-0.00268, +0.00109] (-2.2%) | grid floor 0.00110 mono floor 0.00895 | closes -3% of follower-mono gap
+stress:drop_5pct follower  19/19  0.01811 acc01 0.9690 | +NID  19/19  0.01622 acc01 0.9750 | gain +0.00190 95% CI [+0.00045, +0.00356] (10.5%) | grid floor 0.00073 mono floor 0.00869 | closes 20% of follower-mono gap
+stress:insert_5pct follower  19/19  0.01732 acc01 0.9705 | +NID  19/19  0.01586 acc01 0.9762 | gain +0.00146 95% CI [+0.00020, +0.00287] (8.4%) | grid floor 0.00123 mono floor 0.00913 | closes 18% of follower-mono gap
+stress:trill_tremolo follower  19/19  0.01509 acc01 0.9739 | +NID  19/19  0.01348 acc01 0.9794 | gain +0.00161 95% CI [+0.00033, +0.00307] (10.6%) | grid floor 0.00070 mono floor 0.00865 | closes 25% of follower-mono gap
+stress:tempo_08x follower  19/19  0.01486 acc01 0.9745 | +NID  19/19  0.01326 acc01 0.9801 | gain +0.00160 95% CI [+0.00033, +0.00306] (10.8%) | grid floor 0.00066 mono floor 0.00861 | closes 26% of follower-mono gap
+stress:tempo_125x follower  19/19  0.01575 acc01 0.9741 | +NID  19/19  0.01411 acc01 0.9799 | gain +0.00164 95% CI [+0.00008, +0.00351] (10.4%) | grid floor 0.00066 mono floor 0.00861 | closes 23% of follower-mono gap
+stress:pause_3_5s follower  19/19  0.01480 acc01 0.9746 | +NID  19/19  0.01318 acc01 0.9801 | gain +0.00162 95% CI [+0.00034, +0.00311] (10.9%) | grid floor 0.00066 mono floor 0.00861 | closes 26% of follower-mono gap

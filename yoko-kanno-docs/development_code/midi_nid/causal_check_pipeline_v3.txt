@@ -1,0 +1,7 @@
+vienna/Chopin_op38/Chopin_op38_p20 cut   28.52s rows 189/189 identical=True first_diff=None
+vienna/Chopin_op38/Chopin_op38_p20 cut   59.35s rows 407/407 identical=True first_diff=None
+asap/Transcendental_Etudes_3/Huang14M cut  142.95s rows 1091/1091 identical=True first_diff=None
+asap/Transcendental_Etudes_3/Huang14M cut   42.58s rows 218/218 identical=True first_diff=None
+batik/kv279_3/kv279_3 cut   69.77s rows 797/797 identical=True first_diff=None
+batik/kv279_3/kv279_3 cut  220.07s rows 2327/2327 identical=True first_diff=None
+CAUSAL 6/6 yoko-kanno-midi-v3

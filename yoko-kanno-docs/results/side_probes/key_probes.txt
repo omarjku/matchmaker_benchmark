@@ -1,0 +1,26 @@
+KS kk / dur                                   official_TD=0.360  fixed_TD=0.365  acc=0.877
+KS kk / count                                 official_TD=0.421  fixed_TD=0.421  acc=0.783
+KS kk / bass                                  official_TD=0.483  fixed_TD=0.490  acc=0.808
+KS kk / edges                                 official_TD=0.492  fixed_TD=0.517  acc=0.844
+KS kk / dur+bass+edges                        official_TD=0.316  fixed_TD=0.325  acc=0.901
+KS temperley_cbms / dur                       official_TD=0.420  fixed_TD=0.405  acc=0.799
+KS temperley_cbms / count                     official_TD=0.552  fixed_TD=0.517  acc=0.696
+KS temperley_cbms / bass                      official_TD=0.497  fixed_TD=0.468  acc=0.747
+KS temperley_cbms / edges                     official_TD=0.302  fixed_TD=0.313  acc=0.902
+KS temperley_cbms / dur+bass+edges            official_TD=0.325  fixed_TD=0.325  acc=0.863
+KS temperley_kp / dur                         official_TD=0.322  fixed_TD=0.322  acc=0.904
+KS temperley_kp / count                       official_TD=0.344  fixed_TD=0.344  acc=0.879
+KS temperley_kp / bass                        official_TD=0.353  fixed_TD=0.353  acc=0.895
+KS temperley_kp / edges                       official_TD=0.298  fixed_TD=0.309  acc=0.911
+KS temperley_kp / dur+bass+edges              official_TD=0.255  fixed_TD=0.255  acc=0.933
+KS aarden / dur                               official_TD=0.362  fixed_TD=0.353  acc=0.866
+KS aarden / count                             official_TD=0.450  fixed_TD=0.409  acc=0.781
+KS aarden / bass                              official_TD=0.416  fixed_TD=0.400  acc=0.810
+KS aarden / edges                             official_TD=0.342  fixed_TD=0.353  acc=0.895
+KS aarden / dur+bass+edges                    official_TD=0.248  fixed_TD=0.248  acc=0.935
+KS albrecht_shanahan / dur                    official_TD=0.289  fixed_TD=0.289  acc=0.924
+KS albrecht_shanahan / count                  official_TD=0.378  fixed_TD=0.378  acc=0.854
+KS albrecht_shanahan / bass                   official_TD=0.342  fixed_TD=0.340  acc=0.908
+KS albrecht_shanahan / edges                  official_TD=0.289  fixed_TD=0.300  acc=0.926
+KS albrecht_shanahan / dur+bass+edges         official_TD=0.231  fixed_TD=0.231  acc=0.951
+"LR learned profiles (dur+bass+edges), 5-fold CV official_TD=0.277  fixed_TD=0.277  acc=0.931"

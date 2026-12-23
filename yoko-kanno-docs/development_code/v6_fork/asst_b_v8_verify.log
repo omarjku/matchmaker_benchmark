@@ -1,0 +1,16 @@
+asst_b_v8_online.py: OK
+asst_c_online.py: OK
+piano_cnn.py: OK
+si_online.py: OK
+solution.py: OK
+asst_b_v8_online.npz: OK
+piano_cnn.npz: OK
+requirements.txt: OK
+metadata.yaml: OK
+A 146 tracked all 0.0299523917408232
+B 122 tracked all 0.018596641394110356
+odd 31 tracked all 0.07455132836148289
+smoke 0.1796
+ordersmoke 0.3066
+livebuild 78097
+ordercheck 97040

@@ -1,0 +1,4 @@
+pitch tokens (= baseline)          all=0.5628
+interval tokens                    all=0.2604
+pitch+interval fusion              all=0.3297
+tuned on even files -> ('both', 0); odd(held-out)=0.3580 vs baseline odd=0.5632; all=0.3297

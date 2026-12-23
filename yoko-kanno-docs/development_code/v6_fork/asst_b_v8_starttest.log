@@ -1,0 +1,48 @@
+asap__Transcendental_Etudes_10__CaoJ03M 2 MAE 0.06953452926686653 total 145.883442401886 first10 4.000000476837158 worst [0.]
+time,truth,matched,pred,error
+[[237.857 315.167 317.5   318.167   3.   ]
+ [236.754 314.5   315.833 317.167   2.667]
+ [239.265 317.5   319.167 319.833   2.333]
+ [ 12.114  12.833  15.     15.167   2.333]
+ [238.72  316.833 318.5   319.167   2.333]
+ [238.922 317.167 318.833 319.167   2.   ]
+ [239.206 317.5   319.167 319.5     2.   ]
+ [239.281 317.833 319.167 319.833   2.   ]
+ [239.415 317.833 319.5   319.833   2.   ]
+ [238.653 316.833 318.5   318.833   2.   ]
+ [ 19.049  23.167  24.833  25.      1.833]
+ [ 99.588 133.5   131.5   131.667   1.833]
+ [ 95.975 125.167 126.667 126.833   1.667]
+ [239.462 318.5   319.5   319.833   1.333]
+ [238.409 317.5   318.167 318.833   1.333]
+ [238.123 317.167 317.833 318.5     1.333]]
+30s masses [14.5   5.75 10.42 14.92  5.33 13.92 21.97 55.42  3.67]
+vienna__Chopin_op38__Chopin_op38_p20 2 MAE 0.14603960396039603 total 29.5 first10 25.5 worst [0.]
+pred [-4. -4. -1. -0. -1. -0.  2.  3.  5.  8.  8.  9. 11. 14. 15. 17. 18. 20.] path [-1  1  2  1  2  3  4  5  7  7  8  9 12 13 14 15 16]
+vienna__Chopin_op38__Chopin_op38_p20 0.05 MAE 0.024752475247524754 total 5.0 first10 1.0 worst [0.]
+pred [-4.  -4.  -1.  -0.   2.   3.   5.   6.   8.   9.  11.  12.  13.5 14.
+ 15.  17.  18.  20. ] path [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16]
+vienna__Chopin_op38__Chopin_op38_p20 0.1 MAE 0.024752475247524754 total 5.0 first10 1.0 worst [0.]
+pred [-4.  -4.  -1.  -0.   2.   3.   5.   6.   8.   9.  11.  12.  13.5 14.
+ 15.  17.  18.  20. ] path [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16]
+vienna__Chopin_op38__Chopin_op38_p20 0.15 MAE 0.024752475247524754 total 5.0 first10 1.0 worst [0.]
+pred [-4.  -4.  -1.  -0.   2.   3.   5.   6.   8.   9.  11.  12.  13.5 14.
+ 15.  17.  18.  20. ] path [ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16]
+A repeated asap__Ballades_4__ChenC04M True
+A repeated asap__Ballades_4__Kociuban07M False
+A repeated asap__Ballades_4__Levitsky18M False
+A repeated asap__Ballades_4__LuEric04M False
+A repeated asap__Ballades_4__MiyashitaM04M False
+A repeated asap__Ballades_4__Mizumoto02M True
+A repeated asap__Ballades_4__Nikiforov13M False
+A repeated asap__Etudes_op_25_11__KimSuyeon03M False
+A repeated asap__Etudes_op_25_11__KyykhynenT10M False
+A repeated asap__Etudes_op_25_11__Lisiecki07M False
+A repeated asap__Etudes_op_25_11__MiyashitaM03M False
+A repeated asap__Etudes_op_25_11__Richardson_2013_08M False
+A repeated asap__Etudes_op_25_11__Richardson_2015_03M True
+A repeated asap__Etudes_op_25_11__Sham02M False
+A repeated asap__Etudes_op_25_11__Shychko03M False
+A repeated asap__Etudes_op_25_11__Song02M False
+A repeated asap__Etudes_op_25_11__WangA02M True
+A triggered 4

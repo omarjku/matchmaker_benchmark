@@ -1,0 +1,7 @@
+# External pieces excluded for a constant ground-truth offset (ours AND baseline off by the same 0.9-1.8 beats, IQR < 0.15):
+asap__Fugue_bwv_864__SunD01M
+asap__Fugue_bwv_870__LeeE01M
+asap__Fugue_bwv_885__Guo01M
+asap__Fugue_bwv_887__LiYZ01M
+asap__Fugue_bwv_893__Wong01M
+asap__Keyboard_Sonatas_48-2__GarritsonL03M

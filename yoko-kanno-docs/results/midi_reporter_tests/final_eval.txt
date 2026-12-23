@@ -1,0 +1,6 @@
+NID_PARAMS {'W': 8, 'F': 4, 'dt_max': 1.0, 'order': 1}  follower yoko-kanno-midi-v2 (si_midi_online.PARAMS, frozen)
+valid            follower  19/19  0.00605 acc01 0.9896 | +NID  19/19  0.00557 acc01 0.9916 | gain +0.00048 95% CI [-0.00069, +0.00200] (8.0%) | grid floor 0.00012 mono floor 0.00442 | closes 30% of follower-mono gap
+dev_A            follower 146/146 0.01334 acc01 0.9804 | +NID 146/146 0.01107 acc01 0.9855 | gain +0.00227 95% CI [+0.00169, +0.00287] (17.0%) | grid floor 0.00067 mono floor 0.00741 | closes 38% of follower-mono gap
+new_even         follower  21/23  0.13335 acc01 0.9247 | +NID  21/23  0.13031 acc01 0.9300 | gain +0.00304 95% CI [+0.00024, +0.00563] (2.3%) | grid floor 0.00175 mono floor 0.05347 | closes 4% of follower-mono gap
+dev_B            follower 122/122 0.00689 acc01 0.9919 | +NID 122/122 0.00568 acc01 0.9940 | gain +0.00121 95% CI [+0.00069, +0.00175] (17.5%) | grid floor 0.00023 mono floor 0.00333 | closes 34% of follower-mono gap
+new_odd          follower  21/21  0.06448 acc01 0.9548 | +NID  21/21  0.06280 acc01 0.9576 | gain +0.00168 95% CI [-0.00101, +0.00445] (2.6%) | grid floor 0.00146 mono floor 0.04553 | closes 9% of follower-mono gap

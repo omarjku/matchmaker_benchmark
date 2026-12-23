@@ -1,0 +1,32 @@
+
+primary: 76 recordings common to all; 'rest' drops ['schub_D959-4'] (1)
+| method | tracked | mean (all) | mean (tracked) | acc@0.1 | mean (rest) | lost, also lost by v3 |
+|---|---|---|---|---|---|---|
+| v1 | 66/76 | 0.3333 | 0.2457 | 0.9038 | 0.1864 | 10, 7 |
+| v2 | 70/76 | 0.2194 | 0.2164 | 0.9219 | 0.0687 | 6, 6 |
+| v3 | 69/76 | 0.2299 | 0.2331 | 0.9144 | 0.0794 | 7, 7 |
+| dannenberg | 69/76 | 0.0577 | 0.0474 | 0.9094 | 0.0583 | 7, 6 |
+| pthmm | 58/76 | 0.7193 | 0.0893 | 0.8633 | 0.7387 | 18, 4 |
+| SLT_OLTW | 67/76 | 0.3601 | 0.0545 | 0.9058 | 0.3577 | 9, 6 |
+  v3 lost, dannenberg tracked: ['musicnet__2410__beeth_son_13-1']
+  dannenberg lost, v3 tracked: 1 ['musicnet__2487__beeth_son_4-3']
+  v3 lost, pthmm tracked: ['musicnet__1750__schub_D845-2', 'musicnet__2410__beeth_son_13-1', 'musicnet__2441__beeth_son_29-1']
+  pthmm lost, v3 tracked: 14 ['musicnet__1776__schub_D850-2', 'musicnet__1777__schub_D850-3', 'musicnet__2200__bach_bwv_861_fugue', 'musicnet__2208__bach_bwv_855_prelude', 'musicnet__2209__bach_bwv_849_fugue', 'musicnet__2210__bach_bwv_849_prelude', 'musicnet__2213__bach_bwv_847_fugue', 'musicnet__2224__bach_bwv_852_fugue', 'musicnet__2300__bach_bwv_853_prelude', 'musicnet__2302__bach_bwv_850_fugue']
+  v3 lost, SLT_OLTW tracked: ['musicnet__2410__beeth_son_13-1']
+  SLT_OLTW lost, v3 tracked: 3 ['musicnet__1733__schub_D959-2', 'musicnet__1735__schub_D959-4', 'musicnet__2487__beeth_son_4-3']
+
+secondary: 101 recordings common to all; 'rest' drops ['Sonatas_5'] (4)
+| method | tracked | mean (all) | mean (tracked) | acc@0.1 | mean (rest) | lost, also lost by v3 |
+|---|---|---|---|---|---|---|
+| v1 | 96/101 | 0.5412 | 0.0927 | 0.9527 | 0.0928 | 5, 5 |
+| v2 | 96/101 | 0.5102 | 0.0609 | 0.9537 | 0.0610 | 5, 5 |
+| v3 | 96/101 | 0.5075 | 0.0585 | 0.9587 | 0.0586 | 5, 5 |
+| dannenberg | 88/101 | 0.5898 | 0.0252 | 0.9412 | 0.1422 | 13, 5 |
+| pthmm | 95/101 | 0.5444 | 0.0854 | 0.9347 | 0.0996 | 6, 5 |
+| SLT_OLTW | 88/101 | 37.4344 | 0.0731 | 0.8531 | 29.8293 | 13, 5 |
+  v3 lost, dannenberg tracked: []
+  dannenberg lost, v3 tracked: 8 ['asap__Gran_Etudes_de_Paganini_2_La_campanella__BuiJL03M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__LeungR04M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__Levitsky06M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__LiuC05M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__LiuY03M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__MunA08M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__VuV06M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__ZhangH07M']
+  v3 lost, pthmm tracked: []
+  pthmm lost, v3 tracked: 1 ['asap__Piano_Sonatas_18-1__ZhangH05M']
+  v3 lost, SLT_OLTW tracked: []
+  SLT_OLTW lost, v3 tracked: 8 ['asap__Gran_Etudes_de_Paganini_2_La_campanella__Levitsky06M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__LiuC05M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__LiuY03M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__MunA08M', 'asap__Gran_Etudes_de_Paganini_2_La_campanella__Yang05M', 'asap__Piano_Sonatas_21-3__KimSY04M', 'asap__Piano_Sonatas_21-3__Sekino05M', 'asap__Piano_Sonatas_21-3__YOO05M']

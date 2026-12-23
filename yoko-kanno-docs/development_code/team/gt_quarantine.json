@@ -1,0 +1,8 @@
+{
+ "rule": "real recordings with <60% of labelled notes confirmed by the audio; excluded from all scoring",
+ "keys": [
+  "jiang2023__OverTheWaves-08",
+  "jiang2023__TheBlues-15",
+  "kraisler__05"
+ ]
+}

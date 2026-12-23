@@ -1,0 +1,20 @@
+v7_submission SHA256 9 OK
+v8_submission SHA256 9 OK
+v6 SHA256 c825c5c21499fed4f1854819634e3c6ae06954b5a36d620746d4b9fef10aad67 metadata.yaml OK
+v6 SHA256 be7f39c9533dde867ff9441223aa95cc4b0dbcace1e12a8b8520d1e5fd4987d9 asst_c_online.py OK
+v6 SHA256 c414e5ffb2011ff561bf5e857a94ab4b270f351d69f33a61587f99895975a6d6 piano_cnn.npz OK
+v6 SHA256 3804e13ab05276b4e2b47fbc326a01e08b0cd363987007d63bd464bd0ac9abdd piano_cnn.py OK
+v6 SHA256 29ca05478e04de721812942acde97ee17e03dbf90f2b3076da87bc7d4e8574e4 requirements.txt OK
+v6 SHA256 017e13a8520e4a77e71c739ed3069e6b5cc9ebfe221a54d3ed3ede63c514cd7d si_online.py OK
+v6 SHA256 b5ab6d8fc9b7ba07283847e26ff01e94d01391aff48c565b71f434e9fec962af solution.py OK
+stamp SHA256 bf10d80f1b29883ea3d80dc97ac175b0c0d572ba227315fe3dada253933d2e45 py OK
+stamp SHA256 970135d4b2b908ae9677a58ed7773cdc8bf82b734ca7defa220f1f8077437bb3 npz OK
+mode check librosa 1.0.1 numpy 2.5.5 versions ['v6', 'v7', 'stamp', 'v8']
+unsealed parity asap__Ballades_3__Ko11M 1000 frames x 4, bit exact, repeated opening False
+unsealed parity vienna__Chopin_op38__Chopin_op38_p20 1000 frames x 4, bit exact, repeated opening True
+compound meter and threshold boundary OK
+manifest 31136016bbe4c93bab7bea831b42c6b091a8d127138b0648604c0103fcd49034 and 432 eligible cache digests OK
+bpsd 32 recordings 8 groups 21116 primary annotations per manifest
+musicnet 76 recordings 69 groups 200796 primary annotations per manifest
+pooled 108 recordings 70 groups 221912 primary annotations per manifest
+all eligible cache schemas and raw audio headers OK

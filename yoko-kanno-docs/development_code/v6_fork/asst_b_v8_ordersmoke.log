@@ -1,0 +1,18 @@
+submission : Score-informed onset tracker (audio) (yoko-kanno-audio)
+method     : yoko-kanno-audio
+input type : audio
+fold       : example (1/1 pieces)
+output     : <project>/code/matchmaker_benchmark/results/smoke/yoko-kanno-audio
+
+[1/1] local/Fugue_bwv_858/ex_VuV01M
+* Mock listening to stream....
+* Stop listening to audio stream....
+* Stop listening to audio stream....
+  TRACKED  median_b=0.000  max_dev=0.000b
+
+tracked 1/1 pieces
+metrics written to <project>/code/matchmaker_benchmark/results/smoke/yoko-kanno-audio/metrics.json
+PASS  <project>/experiments/v6_fork/asst_b_v8_order/yoko-kanno-audio
+  warn   smoke run completed (median beat error 0.00b) — this only proves the follower runs
+
+1/1 passed

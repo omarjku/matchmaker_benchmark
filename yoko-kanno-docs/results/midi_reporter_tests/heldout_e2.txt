@@ -1,0 +1,24 @@
+ONE-SHOT HELD-OUT EVALUATION: v1 (si_midi.py) vs frozen E2 (yoko-kanno-midi-v2/si_midi_online.py)
+E2 PARAMS: {'allow_sub_skip': 0, 'fresh_win': 1.5, 'c_extra_fresh': 2.2, 'recent_rep_win': 0.3, 'c_extra_rec': 0.15, 'chord_age_pen': 0.0, 'tempo_alpha': 0.12, 'skip_rec_win': 0.5, 'skip_rec_note_scale': 0.3, 'c_extra': 0.65, 'c_extra_rep': 0.65, 'c_miss_prev': 0.5, 'skip_base': 0.4, 'skip_note': 0.5}
+Bootstrap: 10000 resamples, seed=42, gain = mean_b(v1) - mean_b(E2) (positive = E2 better).
+
+=== dev_B (n=122, GT onsets=160887, clock micro_lag=0/160887) ===
+  v1: tracked=122/122  mean_b=0.00788  tr_mean=0.00788  acc@0.05=0.9919  acc@0.1=0.9920  acc@0.5=0.9959  jumps=0  rtf=0.00008
+  E2: tracked=122/122  mean_b=0.00689  tr_mean=0.00689  acc@0.05=0.9917  acc@0.1=0.9919  acc@0.5=0.9964  jumps=0  rtf=0.00011
+  Paired bootstrap (per-rec, 10000) v1-E2 pooled mean_b gain : +0.00099  95% CI [+0.00036, +0.00179]  (+12.6% vs v1)
+  Paired bootstrap (per-rec, 10000) v1-E2 rec-avg mean_b gain: +0.00079  95% CI [+0.00034, +0.00133]
+  Paired bootstrap (per-rec, 10000) E2-v1 acc@0.1 gain       : -0.00009  95% CI [-0.00061, +0.00045]
+  Comp-clustered bootstrap (10000)  v1-E2 pooled mean_b gain : +0.00099  95% CI [+0.00029, +0.00174]
+  v1 lost (0): []
+  E2 lost (0): []
+
+=== new_odd_fixed (n=21, GT onsets=22909, clock micro_lag=14/22909) ===
+  v1: tracked= 21/21  mean_b=0.06633  tr_mean=0.06633  acc@0.05=0.9532  acc@0.1=0.9536  acc@0.5=0.9725  jumps=1  rtf=0.00006
+  E2: tracked= 21/21  mean_b=0.06448  tr_mean=0.06448  acc@0.05=0.9541  acc@0.1=0.9548  acc@0.5=0.9743  jumps=1  rtf=0.00008
+  Paired bootstrap (per-rec, 10000) v1-E2 pooled mean_b gain : +0.00185  95% CI [+0.00087, +0.00321]  (+2.8% vs v1)
+  Paired bootstrap (per-rec, 10000) v1-E2 rec-avg mean_b gain: +0.00327  95% CI [+0.00115, +0.00626]
+  Paired bootstrap (per-rec, 10000) E2-v1 acc@0.1 gain       : +0.00118  95% CI [+0.00015, +0.00240]
+  Comp-clustered bootstrap (10000)  v1-E2 pooled mean_b gain : +0.00185  95% CI [+0.00057, +0.00377]
+  v1 lost (0): []
+  E2 lost (0): []
+

@@ -1,0 +1,13 @@
+pieces 19 onsets 31995
+v7 0.028707958180599985 lost 0
+fast0 0.032329100067679965 lost 0
+fast1 0.033695709975478536 lost 0
+skip0 0.030354047153196888 lost 0
+skip1 0.029735454877366646 lost 0
+chord0 0.029381753191535857 lost 0
+chord1 0.032231930923342686 lost 0
+tempo0 0.029985240802744027 lost 0
+tempo1 0.030924166379673143 lost 0
+quiet0 0.034749251586382306 lost 0
+quiet1 0.032064464998014235 lost 0
+frozen options {'fast': {'lam_fast': 7.5, 'fast_cap': 4.0}, 'skip': {'skip_base': 0.35, 'skip_note': 0.25}, 'chord': {'gamma': 0.35, 'unexp_pen': 0.8}, 'tempo': {'tempo_alpha': 0.35, 'tau0': 0.04}, 'quiet': {'pi_prior': 0.08, 'step_cost': 0.4}}

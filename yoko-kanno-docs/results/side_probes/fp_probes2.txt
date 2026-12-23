@@ -1,0 +1,6 @@
+pitch tokens (baseline)                  all=0.5628  untransformed=0.8481  transformed=0.0890
+interval tokens                          all=0.2613  untransformed=0.3028  transformed=0.1923
+12 transpositions x pitch table (max)    all=0.6934  untransformed=0.7480  transformed=0.6028
+transpositions + 1.0x untransposed       all=0.6934  untransformed=0.7480  transformed=0.6028
+transpositions + 1.5x untransposed       all=0.7266  untransformed=0.8149  transformed=0.5800
+transpositions + 2.0x untransposed       all=0.7272  untransformed=0.8353  transformed=0.5477
