@@ -424,22 +424,24 @@ Each test has the same form: **Question → How → Result → What it means →
 #### T4. Which program should listen to the piano?
 
 - **Question:** Several programs turn sound into notes. Which one is best for live use?
-- **How:** each program wrote the notes of the 20 public pieces. The same matcher followed them.
+- **How:** each program wrote the notes of the 20 public pieces. The same matcher (`dannenberg`; `pthmm` for basic-pitch) followed them. "Prediction" uses the tempo and looks ahead by the delay of the program. (With 150 ms in place of 146 ms, madmom gets 0.117, the number in the version table.)
+- **Corrected on 27 December 2026:** all rows are calculated again with one rule, the mean error in score beats over all 19,533 notes. Before, some rows used another unit or another average.
 - **Result:**
 
 | Program | Tracked | Mean error | Delay | Usable? |
 |---|---|---|---|---|
-| **madmom** + prediction | 20/20 | 0.117 | 146 ms | **yes, our choice** |
+| **madmom** + prediction | 20/20 | 0.114 | 146 ms | **yes, our choice** |
 | madmom, no prediction | 20/20 | 0.519 | 146 ms | too late |
-| online_amt + prediction | 19/20 | 0.196 | 160 ms | possible leak |
-| Onsets & Velocities | 20/20 | 0.066 | about 2.8 s | not live |
-| Transkun | 20/20 | 0.063 | whole file | not live |
-| basic-pitch | 18/20 | 0.65 | not live | probably a leak |
-| *perfect notes, no delay* | 20/20 | 0.016 | 0 | only a comparison |
-| *perfect notes, 150 ms late* | 20/20 | 0.118 | 150 ms | only a comparison |
+| online_amt + prediction | 19/20 | 0.137 | 160 ms | possible leak |
+| Onsets & Velocities + prediction | 20/20 | 0.075 | about 2.8 s | not live |
+| Transkun + prediction | 20/20 | 0.069 | whole file | not live |
+| basic-pitch + prediction | 18/20 | 0.709 | not live | probably a leak |
+| *perfect notes, no delay* | 20/20 | 0.015 | 0 | only a comparison |
+| *perfect notes, 150 ms late, no prediction* | 20/20 | 0.569 | 150 ms | only a comparison |
+| *perfect notes, 150 ms late* + prediction | 20/20 | 0.098 | 150 ms | only a comparison |
 
-- **What it means:** look at the last two rows. Even *perfect* notes are bad if they are 150 ms late. So we worked on prediction, not on a better network.
-- **Files:** `dev/AUDIO_RESULTS.md`, `dev/amt/`, `dev/amt_replay_valid.py`, `dev/predict_sweep.py`
+- **What it means:** look at the last three rows. Even *perfect* notes are bad if they are 150 ms late. So we worked on prediction, not on a better network.
+- **Files:** `dev/t4_recheck.py` (makes this table), `dev/amt_replay_valid.py`, `dev/predict_sweep.py`; first version with the old numbers: `dev/AUDIO_RESULTS.md`, `dev/amt/`
 
 ### Part B: is our program correct?
 
@@ -452,7 +454,7 @@ Each test has the same form: **Question → How → Result → What it means →
 #### T6. Does it really never look into the future? (causality)
 
 - **Question:** This is the most important rule. How can we be sure?
-- **How:** cut a performance at some point, or destroy everything after this point. All reports **before** the point must stay exactly the same.
+- **How:** cut a performance at some point, or destroy everything after this point. All reports **before** the point must stay exactly the same. (For the complete programs we compare the reports up to 0.1 seconds before the cut.)
 - **Result:** always the same.
 
 | Version | Test | Passed |
@@ -565,7 +567,7 @@ Each test has the same form: **Question → How → Result → What it means →
 
 #### T14. MIDI stress test
 
-- **How:** 20 pieces × 12 situations = 240 trials. All from tuning data, so this shows stability, not a fair ranking on new music.
+- **How:** 20 pieces × 12 situations = 240 trials. 12 pieces are tuning data and 8 are from the public set, so this shows stability, not a fair ranking on new music.
 
 ![MIDI stress test](figures/midi_stress.png)
 
@@ -800,7 +802,7 @@ We should write these in the report before somebody asks.
 5. **v2 is better than v3 on MusicNet**, and `dannenberg` has the lowest error there and also a lower mean on the hidden test.
 6. **Rare wrong jump:** 1 of 108 sealed audio recordings and 1 of 177 sealed MIDI recordings (the same Schubert rondo).
 7. **Timing detail of audio:** the benchmark delivers sound that ends 40 ms after the time of our report. Our program uses all of the delivered sound. Every audio entry gets the same sound.
-8. **Two development recordings** share their composition with a hidden piece (Mozart sonata No. 12, 1st movement), played by other pianists. No hidden recording was used.
+8. **Two development recordings** share their composition with a hidden piece (Beethoven, sonata No. 12, Op. 26, 1st movement), played by other pianists. No hidden recording was used.
 9. **Pitch:** the audio follower needs a normally tuned piano (T12).
 10. **The network has a non-commercial licence** (CC BY-NC-SA 4.0). This is fine for a course.
 11. **We used AI assistants** for a large part of the code, the tests, the lab notes and this guide. The report must say this as the course rules ask. In the file names, `asst_a` to `asst_d` show which assistant wrote a file.
@@ -950,7 +952,7 @@ If a lab note and this guide have different numbers, the guide is newer. Lab not
 - **Talk:** January 2027.
 - **AI statement** in the report, as the course rules ask.
 - **Public board:** check when the website shows our two entries, and then use the published rank.
-- **Annotation task** of the course: we wait for more information.
+- **Annotation task** of the course: cancelled by the lecturer on 9 December 2026.
 
 ---
 

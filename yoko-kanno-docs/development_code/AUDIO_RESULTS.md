@@ -1,5 +1,7 @@
 # Audio score following: exploration results (19 Dec 2026)
 
+> **Note, 27 December 2026:** this is the first log. Its table mixes two units and two kinds of average. The corrected numbers are in the guide, test T4 (`t4_recheck.py`).
+
 **Correction (Assistant C's review, verified):** the official unit is mean absolute error in score beats, pooled over all notes, with no musical-beat factor. In that unit our best system scores **0.117** (20/20 tracked, 73% within 0.1 beat), not 0.099. #43 reports 0.101, so we are close behind it, not level. Rows marked * below use the old unit; the official pooled numbers are: ours 0.117, no prediction 0.519, arzt_tempo 0.360, arzt 0.398, dixon 0.534, pfkorz 0.753.
 
 All numbers are on the **validation fold** (20 pieces: ASAP 10, Batik 6, Vienna 4). Nothing was run on the eval fold or submitted. "Tracked" uses the audio rule (no 30 s window with median error > 1 beat). mean_b = mean beat error; acc@0.1 = share of onsets within 0.1 beat.
